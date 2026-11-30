@@ -49,6 +49,13 @@
       <a class="pill" href="https://huggingface.co/datasets/Pleuron/ToA-Eval" target="_blank" rel="noopener" data-link="data"><span class="emoji" aria-hidden="true">🤗</span>Data</a>
       <a class="pill demo" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg>Demo</a>
     </div>
+    <section id="abstract" aria-labelledby="abstract-heading" style="max-width: 82ch; margin: 2rem auto; text-align: left;">
+      <h2 id="abstract-heading">Abstract</h2>
+      <p>Large language model agents rely on external tools to access information beyond internal reasoning, yet tool use is not uniformly beneficial: a tool call can correct failed internal reasoning, but it can also introduce noise, increase cost, or corrupt an otherwise correct answer. We study this problem as a <em>Think-or-Act</em> decision: whether an agent should rely on internal reasoning or invoke an external tool for a given input, where a wrong decision shows up either as tool overuse or as tool underuse. To evaluate this decision, we introduce <strong>ToA-Eval</strong>, a model-specific protocol that maps each agent's own decision boundary by contrasting each input's outcome with and without tool use, labelling it ACT when the tool fixes an error and THINK when it corrupts a correct answer.</p>
+      <p>To control this decision, we propose <strong>ToA-Steer</strong>, a training-free activation-steering method that adaptively selects the sign and magnitude of a single THINK/ACT steering direction for each input, instead of applying a globally fixed strength. <strong>ToA-Steer</strong> projects each input's hidden representation into a PCA-reduced latent space, and uses K-Means clustering to automatically select a cluster-specific steering coefficient, encouraging tool use when beneficial and discouraging it when they hurt.</p>
+      <p>Across four reasoning benchmarks and diverse LLMs, ToA-Steer achieves the highest accuracy in all 16 model–benchmark settings, outperforming prompt-based and static-steering baselines and even SFT and GRPO trained on the same labels without any parameter update. On Qwen3-8B, it raises mean accuracy from 0.598 with prompting to 0.723 and, relative to no steering, improves accuracy by 16 points on ACT-needed instances and 9 points on THINK-preferred instances at the same time.</p>
+      <p>Further analysis shows that THINK/ACT signals concentrate at a consistent relative depth of mid-late layers across all four models, and that optimal steering is cluster-dependent, supporting instance-conditioned rather than globally fixed tool-use control.</p>
+    </section>
     <div class="axis" aria-hidden="true"><span>THINK</span><i></i><span>ACT</span></div>
   </div>
 </header>
