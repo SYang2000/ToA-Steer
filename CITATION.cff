@@ -24,5 +24,6 @@ preferred-citation:
     - family-names: Hovy
       given-names: Eduard
   year: 2026
+  doi: "10.5281/zenodo.24670910"
   url: "https://syang2000.github.io/ToA-Steer/"
   notes: "Preprint"
