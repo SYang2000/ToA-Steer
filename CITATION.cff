@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the ToA-Steer preprint when using this work."
+title: "ToA-Steer"
+authors:
+  - family-names: Yang
+    given-names: Shuo
+  - family-names: Han
+    given-names: Caren
+  - family-names: Wang
+    given-names: Shuhe
+  - family-names: Hovy
+    given-names: Eduard
+url: "https://syang2000.github.io/ToA-Steer/"
+preferred-citation:
+  type: unpublished
+  title: "To Think or to Act? A Single Activation Direction Controls Adaptive Tool Use in LLM Agents"
+  authors:
+    - family-names: Yang
+      given-names: Shuo
+    - family-names: Han
+      given-names: Caren
+    - family-names: Wang
+      given-names: Shuhe
+    - family-names: Hovy
+      given-names: Eduard
+  year: 2026
+  url: "https://syang2000.github.io/ToA-Steer/"
+  notes: "Preprint"
