@@ -13,6 +13,7 @@ Code will be released in this repository soon.
   title  = {To Think or to Act? A Single Activation Direction Controls Adaptive Tool Use in {LLM} Agents},
   author = {Yang, Shuo and Han, Caren and Wang, Shuhe and Hovy, Eduard},
   year   = {2026},
+  doi    = {10.5281/zenodo.24670910},
   note   = {Preprint},
   url    = {https://syang2000.github.io/ToA-Steer/}
 }
